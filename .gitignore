@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+target/
+backend/**/target/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Environment and local config
+.env
+.env.*
+*.local
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary and packaged files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Database exports
+*.sql
+*.dump
